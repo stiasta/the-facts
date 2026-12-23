@@ -87,6 +87,21 @@ jobs:
             --image "$registry_server/the-facts:$IMAGE_TAG" \
             --output none
 
+          status_code=""
+          for attempt in {1..30}; do
+            status_code="$(curl --silent --output /dev/null --write-out '%{http_code}' --max-time 10 "$app_url/mcp" || true)"
+            if [[ "$status_code" == "405" ]]; then
+              break
+            fi
+            echo "Waiting for MCP endpoint, got HTTP ${status_code:-no response} ($attempt/30)"
+            sleep 10
+          done
+
+          if [[ "$status_code" != "405" ]]; then
+            echo "MCP endpoint did not become ready (last HTTP status: ${status_code:-no response})." >&2
+            exit 1
+          fi
+
           echo "app_url=$app_url" >> "$GITHUB_OUTPUT"
           echo "app_insights_connection_string=$app_insights_connection_string" >> "$GITHUB_OUTPUT"
 
