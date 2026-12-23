@@ -74,6 +74,13 @@ jobs:
             --file Dockerfile \
             .
 
+          az containerapp registry set \
+            --resource-group "$AZURE_RESOURCE_GROUP" \
+            --name "$app_name" \
+            --server "$registry_server" \
+            --identity system \
+            --output none
+
           az containerapp update \
             --resource-group "$AZURE_RESOURCE_GROUP" \
             --name "$app_name" \

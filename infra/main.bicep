@@ -79,18 +79,13 @@ resource app 'Microsoft.App/containerApps@2024-03-01' = {
         transport: 'auto'
         allowInsecure: false
       }
-      registries: [
-        {
-          server: registry.properties.loginServer
-          identity: 'system'
-        }
-      ]
+      registries: []
     }
     template: {
       containers: [
         {
           name: appName
-          image: 'mcr.microsoft.com/azuredocs/containerapps-helloworld:latest'
+          image: 'mcr.microsoft.com/dotnet/samples:aspnetapp'
           env: [
             {
               name: 'MCP_TRANSPORT'
