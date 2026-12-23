@@ -1,0 +1,1182 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "no.tax.trinnskatt",
+  "records": [
+    {
+      "id": "trinnskatt-2016-tier-1",
+      "dimensions": {
+        "year": "2016",
+        "tier": "1"
+      },
+      "validFrom": "2016-01-01",
+      "validTo": "2016-12-31",
+      "data": {
+        "incomeFromNok": 159800,
+        "incomeToNok": 224900,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 0.44,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2016",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2016-tier-2",
+      "dimensions": {
+        "year": "2016",
+        "tier": "2"
+      },
+      "validFrom": "2016-01-01",
+      "validTo": "2016-12-31",
+      "data": {
+        "incomeFromNok": 224900,
+        "incomeToNok": 565400,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2016",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2016-tier-3",
+      "dimensions": {
+        "year": "2016",
+        "tier": "3"
+      },
+      "validFrom": "2016-01-01",
+      "validTo": "2016-12-31",
+      "data": {
+        "incomeFromNok": 565400,
+        "incomeToNok": 909500,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 10.7,
+        "regionalException": "Finnmark og Nord-Troms",
+        "regionalRatePercent": 8.7
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2016",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2016-tier-4",
+      "dimensions": {
+        "year": "2016",
+        "tier": "4"
+      },
+      "validFrom": "2016-01-01",
+      "validTo": "2016-12-31",
+      "data": {
+        "incomeFromNok": 909500,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "over",
+        "ratePercent": 13.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2016",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2017-tier-1",
+      "dimensions": {
+        "year": "2017",
+        "tier": "1"
+      },
+      "validFrom": "2017-01-01",
+      "validTo": "2017-12-31",
+      "data": {
+        "incomeFromNok": 164100,
+        "incomeToNok": 230950,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 0.93,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2017",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2017-tier-2",
+      "dimensions": {
+        "year": "2017",
+        "tier": "2"
+      },
+      "validFrom": "2017-01-01",
+      "validTo": "2017-12-31",
+      "data": {
+        "incomeFromNok": 230950,
+        "incomeToNok": 580650,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 2.41,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2017",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2017-tier-3",
+      "dimensions": {
+        "year": "2017",
+        "tier": "3"
+      },
+      "validFrom": "2017-01-01",
+      "validTo": "2017-12-31",
+      "data": {
+        "incomeFromNok": 580650,
+        "incomeToNok": 934050,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 11.52,
+        "regionalException": "Finnmark og Nord-Troms",
+        "regionalRatePercent": 9.52
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2017",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2017-tier-4",
+      "dimensions": {
+        "year": "2017",
+        "tier": "4"
+      },
+      "validFrom": "2017-01-01",
+      "validTo": "2017-12-31",
+      "data": {
+        "incomeFromNok": 934050,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "over",
+        "ratePercent": 14.52,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2017",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2018-tier-1",
+      "dimensions": {
+        "year": "2018",
+        "tier": "1"
+      },
+      "validFrom": "2018-01-01",
+      "validTo": "2018-12-31",
+      "data": {
+        "incomeFromNok": 169000,
+        "incomeToNok": 237900,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.4,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2018",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2018-tier-2",
+      "dimensions": {
+        "year": "2018",
+        "tier": "2"
+      },
+      "validFrom": "2018-01-01",
+      "validTo": "2018-12-31",
+      "data": {
+        "incomeFromNok": 237900,
+        "incomeToNok": 598050,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 3.3,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2018",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2018-tier-3",
+      "dimensions": {
+        "year": "2018",
+        "tier": "3"
+      },
+      "validFrom": "2018-01-01",
+      "validTo": "2018-12-31",
+      "data": {
+        "incomeFromNok": 598050,
+        "incomeToNok": 962050,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 12.4,
+        "regionalException": "Finnmark og Nord-Troms",
+        "regionalRatePercent": 10.4
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2018",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2018-tier-4",
+      "dimensions": {
+        "year": "2018",
+        "tier": "4"
+      },
+      "validFrom": "2018-01-01",
+      "validTo": "2018-12-31",
+      "data": {
+        "incomeFromNok": 962050,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "over",
+        "ratePercent": 15.4,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2018",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2019-tier-1",
+      "dimensions": {
+        "year": "2019",
+        "tier": "1"
+      },
+      "validFrom": "2019-01-01",
+      "validTo": "2019-12-31",
+      "data": {
+        "incomeFromNok": 174500,
+        "incomeToNok": 245650,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.9,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2019",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2019-tier-2",
+      "dimensions": {
+        "year": "2019",
+        "tier": "2"
+      },
+      "validFrom": "2019-01-01",
+      "validTo": "2019-12-31",
+      "data": {
+        "incomeFromNok": 245650,
+        "incomeToNok": 617500,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 4.2,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2019",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2019-tier-3",
+      "dimensions": {
+        "year": "2019",
+        "tier": "3"
+      },
+      "validFrom": "2019-01-01",
+      "validTo": "2019-12-31",
+      "data": {
+        "incomeFromNok": 617500,
+        "incomeToNok": 964800,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 13.2,
+        "regionalException": "Finnmark og Nord-Troms",
+        "regionalRatePercent": 11.2
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2019",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2019-tier-4",
+      "dimensions": {
+        "year": "2019",
+        "tier": "4"
+      },
+      "validFrom": "2019-01-01",
+      "validTo": "2019-12-31",
+      "data": {
+        "incomeFromNok": 964800,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "over",
+        "ratePercent": 16.2,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2019",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2020-tier-1",
+      "dimensions": {
+        "year": "2020",
+        "tier": "1"
+      },
+      "validFrom": "2020-01-01",
+      "validTo": "2020-12-31",
+      "data": {
+        "incomeFromNok": 180800,
+        "incomeToNok": 254500,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.9,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2020",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2020-tier-2",
+      "dimensions": {
+        "year": "2020",
+        "tier": "2"
+      },
+      "validFrom": "2020-01-01",
+      "validTo": "2020-12-31",
+      "data": {
+        "incomeFromNok": 254500,
+        "incomeToNok": 639750,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 4.2,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2020",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2020-tier-3",
+      "dimensions": {
+        "year": "2020",
+        "tier": "3"
+      },
+      "validFrom": "2020-01-01",
+      "validTo": "2020-12-31",
+      "data": {
+        "incomeFromNok": 639750,
+        "incomeToNok": 999550,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 13.2,
+        "regionalException": "tiltakssonen Troms og Finnmark",
+        "regionalRatePercent": 11.2
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2020",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2020-tier-4",
+      "dimensions": {
+        "year": "2020",
+        "tier": "4"
+      },
+      "validFrom": "2020-01-01",
+      "validTo": "2020-12-31",
+      "data": {
+        "incomeFromNok": 999550,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "over",
+        "ratePercent": 16.2,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2020",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2021-tier-1",
+      "dimensions": {
+        "year": "2021",
+        "tier": "1"
+      },
+      "validFrom": "2021-01-01",
+      "validTo": "2021-12-31",
+      "data": {
+        "incomeFromNok": 184800,
+        "incomeToNok": 260100,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2021",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2021-tier-2",
+      "dimensions": {
+        "year": "2021",
+        "tier": "2"
+      },
+      "validFrom": "2021-01-01",
+      "validTo": "2021-12-31",
+      "data": {
+        "incomeFromNok": 260100,
+        "incomeToNok": 651250,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 4.0,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2021",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2021-tier-3",
+      "dimensions": {
+        "year": "2021",
+        "tier": "3"
+      },
+      "validFrom": "2021-01-01",
+      "validTo": "2021-12-31",
+      "data": {
+        "incomeFromNok": 651250,
+        "incomeToNok": 1021550,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 13.2,
+        "regionalException": "tiltakssonen Troms og Finnmark",
+        "regionalRatePercent": 11.2
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2021",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2021-tier-4",
+      "dimensions": {
+        "year": "2021",
+        "tier": "4"
+      },
+      "validFrom": "2021-01-01",
+      "validTo": "2021-12-31",
+      "data": {
+        "incomeFromNok": 1021550,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "over",
+        "ratePercent": 16.2,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2021",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2022-tier-1",
+      "dimensions": {
+        "year": "2022",
+        "tier": "1"
+      },
+      "validFrom": "2022-01-01",
+      "validTo": "2022-12-31",
+      "data": {
+        "incomeFromNok": 190350,
+        "incomeToNok": 267899,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2022",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2022-tier-2",
+      "dimensions": {
+        "year": "2022",
+        "tier": "2"
+      },
+      "validFrom": "2022-01-01",
+      "validTo": "2022-12-31",
+      "data": {
+        "incomeFromNok": 267900,
+        "incomeToNok": 643799,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 4.0,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2022",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2022-tier-3",
+      "dimensions": {
+        "year": "2022",
+        "tier": "3"
+      },
+      "validFrom": "2022-01-01",
+      "validTo": "2022-12-31",
+      "data": {
+        "incomeFromNok": 643800,
+        "incomeToNok": 969199,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 13.4,
+        "regionalException": "tiltakssonen Troms og Finnmark",
+        "regionalRatePercent": 11.4
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2022",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2022-tier-4",
+      "dimensions": {
+        "year": "2022",
+        "tier": "4"
+      },
+      "validFrom": "2022-01-01",
+      "validTo": "2022-12-31",
+      "data": {
+        "incomeFromNok": 969200,
+        "incomeToNok": 1999999,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 16.4,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2022",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2022-tier-5",
+      "dimensions": {
+        "year": "2022",
+        "tier": "5"
+      },
+      "validFrom": "2022-01-01",
+      "validTo": "2022-12-31",
+      "data": {
+        "incomeFromNok": 2000000,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "over",
+        "ratePercent": 17.4,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2022",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2023-tier-1",
+      "dimensions": {
+        "year": "2023",
+        "tier": "1"
+      },
+      "validFrom": "2023-01-01",
+      "validTo": "2023-12-31",
+      "data": {
+        "incomeFromNok": 198350,
+        "incomeToNok": 279149,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2023",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2023-tier-2",
+      "dimensions": {
+        "year": "2023",
+        "tier": "2"
+      },
+      "validFrom": "2023-01-01",
+      "validTo": "2023-12-31",
+      "data": {
+        "incomeFromNok": 279150,
+        "incomeToNok": 642949,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 4.0,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2023",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2023-tier-3",
+      "dimensions": {
+        "year": "2023",
+        "tier": "3"
+      },
+      "validFrom": "2023-01-01",
+      "validTo": "2023-12-31",
+      "data": {
+        "incomeFromNok": 642950,
+        "incomeToNok": 926799,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 13.5,
+        "regionalException": "tiltakssonen Troms og Finnmark",
+        "regionalRatePercent": 11.5
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2023",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2023-tier-4",
+      "dimensions": {
+        "year": "2023",
+        "tier": "4"
+      },
+      "validFrom": "2023-01-01",
+      "validTo": "2023-12-31",
+      "data": {
+        "incomeFromNok": 926800,
+        "incomeToNok": 1499999,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 16.5,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2023",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2023-tier-5",
+      "dimensions": {
+        "year": "2023",
+        "tier": "5"
+      },
+      "validFrom": "2023-01-01",
+      "validTo": "2023-12-31",
+      "data": {
+        "incomeFromNok": 1500000,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "over",
+        "ratePercent": 17.5,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2023",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2024-tier-1",
+      "dimensions": {
+        "year": "2024",
+        "tier": "1"
+      },
+      "validFrom": "2024-01-01",
+      "validTo": "2024-12-31",
+      "data": {
+        "incomeFromNok": 208051,
+        "incomeToNok": 292850,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2024",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2024-tier-2",
+      "dimensions": {
+        "year": "2024",
+        "tier": "2"
+      },
+      "validFrom": "2024-01-01",
+      "validTo": "2024-12-31",
+      "data": {
+        "incomeFromNok": 292851,
+        "incomeToNok": 670000,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 4.0,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2024",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2024-tier-3",
+      "dimensions": {
+        "year": "2024",
+        "tier": "3"
+      },
+      "validFrom": "2024-01-01",
+      "validTo": "2024-12-31",
+      "data": {
+        "incomeFromNok": 670001,
+        "incomeToNok": 937900,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 13.6,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2024",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2024-tier-4",
+      "dimensions": {
+        "year": "2024",
+        "tier": "4"
+      },
+      "validFrom": "2024-01-01",
+      "validTo": "2024-12-31",
+      "data": {
+        "incomeFromNok": 937901,
+        "incomeToNok": 1350000,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 16.6,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2024",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2024-tier-5",
+      "dimensions": {
+        "year": "2024",
+        "tier": "5"
+      },
+      "validFrom": "2024-01-01",
+      "validTo": "2024-12-31",
+      "data": {
+        "incomeFromNok": 1350001,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "from-and-including",
+        "ratePercent": 17.6,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2024",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2025-tier-1",
+      "dimensions": {
+        "year": "2025",
+        "tier": "1"
+      },
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "data": {
+        "incomeFromNok": 217401,
+        "incomeToNok": 306050,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2025",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2025-tier-2",
+      "dimensions": {
+        "year": "2025",
+        "tier": "2"
+      },
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "data": {
+        "incomeFromNok": 306051,
+        "incomeToNok": 697150,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 4.0,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2025",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2025-tier-3",
+      "dimensions": {
+        "year": "2025",
+        "tier": "3"
+      },
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "data": {
+        "incomeFromNok": 697151,
+        "incomeToNok": 942400,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 13.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2025",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2025-tier-4",
+      "dimensions": {
+        "year": "2025",
+        "tier": "4"
+      },
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "data": {
+        "incomeFromNok": 942401,
+        "incomeToNok": 1410750,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 16.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2025",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2025-tier-5",
+      "dimensions": {
+        "year": "2025",
+        "tier": "5"
+      },
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "data": {
+        "incomeFromNok": 1410751,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "from-and-including",
+        "ratePercent": 17.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2025",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2026-tier-1",
+      "dimensions": {
+        "year": "2026",
+        "tier": "1"
+      },
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "data": {
+        "incomeFromNok": 226101,
+        "incomeToNok": 318300,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 1.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2026",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2026-tier-2",
+      "dimensions": {
+        "year": "2026",
+        "tier": "2"
+      },
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "data": {
+        "incomeFromNok": 318301,
+        "incomeToNok": 725050,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 4.0,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2026",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2026-tier-3",
+      "dimensions": {
+        "year": "2026",
+        "tier": "3"
+      },
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "data": {
+        "incomeFromNok": 725051,
+        "incomeToNok": 980100,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 13.7,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2026",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2026-tier-4",
+      "dimensions": {
+        "year": "2026",
+        "tier": "4"
+      },
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "data": {
+        "incomeFromNok": 980101,
+        "incomeToNok": 1467200,
+        "incomeRangeQualifier": "between",
+        "ratePercent": 16.8,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2026",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "trinnskatt-2026-tier-5",
+      "dimensions": {
+        "year": "2026",
+        "tier": "5"
+      },
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "data": {
+        "incomeFromNok": 1467201,
+        "incomeToNok": null,
+        "incomeRangeQualifier": "from-and-including",
+        "ratePercent": 17.8,
+        "regionalException": null,
+        "regionalRatePercent": null
+      },
+      "source": {
+        "publisher": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/satser/trinnskatt/?year=2026",
+        "lastUpdated": null,
+        "verifiedOn": "2026-12-03",
+        "licenseStatus": "not-assessed"
+      }
+    }
+  ]
+}

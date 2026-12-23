@@ -1,0 +1,7 @@
+bin/
+obj/
+TestResults/
+.vs/
+.idea/
+site/node_modules/
+site/dist/

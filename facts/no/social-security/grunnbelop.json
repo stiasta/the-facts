@@ -1,0 +1,2142 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "no.social-security.grunnbelop",
+  "records": [
+    {
+      "id": "no-g-1967-01-01",
+      "dimensions": {
+        "year": "1967"
+      },
+      "validFrom": "1967-01-01",
+      "validTo": "1967-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 5400,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 5400,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 450,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": null
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1968-01-01",
+      "dimensions": {
+        "year": "1968"
+      },
+      "validFrom": "1968-01-01",
+      "validTo": "1968-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 5900,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 5900,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 492,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.092593
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1969-01-01",
+      "dimensions": {
+        "year": "1969"
+      },
+      "validFrom": "1969-01-01",
+      "validTo": "1969-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 6400,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 6400,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 533,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.084746
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1970-01-01",
+      "dimensions": {
+        "year": "1970"
+      },
+      "validFrom": "1970-01-01",
+      "validTo": "1970-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 6800,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 6800,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 567,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.0625
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1971-01-01",
+      "dimensions": {
+        "year": "1971"
+      },
+      "validFrom": "1971-01-01",
+      "validTo": "1971-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 7200,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 600,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.058824
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1971-05-01",
+      "dimensions": {
+        "year": "1971"
+      },
+      "validFrom": "1971-05-01",
+      "validTo": "1971-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 7500,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 7400,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 625,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.041667
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1972-01-01",
+      "dimensions": {
+        "year": "1972"
+      },
+      "validFrom": "1972-01-01",
+      "validTo": "1972-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 7900,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 7900,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 658,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.053333
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1973-01-01",
+      "dimensions": {
+        "year": "1973"
+      },
+      "validFrom": "1973-01-01",
+      "validTo": "1973-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 8500,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 8500,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 708,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.075949
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1974-01-01",
+      "dimensions": {
+        "year": "1974"
+      },
+      "validFrom": "1974-01-01",
+      "validTo": "1974-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 9200,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 767,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.082353
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1974-05-01",
+      "dimensions": {
+        "year": "1974"
+      },
+      "validFrom": "1974-05-01",
+      "validTo": "1974-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 9700,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 9533,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 808,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.054348
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1975-01-01",
+      "dimensions": {
+        "year": "1975"
+      },
+      "validFrom": "1975-01-01",
+      "validTo": "1975-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 10400,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 867,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.072165
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1975-05-01",
+      "dimensions": {
+        "year": "1975"
+      },
+      "validFrom": "1975-05-01",
+      "validTo": "1975-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 11000,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 10800,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 917,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.057692
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1976-01-01",
+      "dimensions": {
+        "year": "1976"
+      },
+      "validFrom": "1976-01-01",
+      "validTo": "1976-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 11800,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 983,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.072727
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1976-05-01",
+      "dimensions": {
+        "year": "1976"
+      },
+      "validFrom": "1976-05-01",
+      "validTo": "1976-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 12100,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 12000,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 1008,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.025424
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1977-01-01",
+      "dimensions": {
+        "year": "1977"
+      },
+      "validFrom": "1977-01-01",
+      "validTo": "1977-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 13100,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 1092,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.082645
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1977-05-01",
+      "dimensions": {
+        "year": "1977"
+      },
+      "validFrom": "1977-05-01",
+      "validTo": "1977-11-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 13400,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 1117,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.022901
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1977-12-01",
+      "dimensions": {
+        "year": "1977"
+      },
+      "validFrom": "1977-12-01",
+      "validTo": "1978-06-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 14400,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 13383,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 1200,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.074627
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1978-07-01",
+      "dimensions": {
+        "year": "1978"
+      },
+      "validFrom": "1978-07-01",
+      "validTo": "1978-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 14700,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 14550,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 1225,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.020833
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1979-01-01",
+      "dimensions": {
+        "year": "1979"
+      },
+      "validFrom": "1979-01-01",
+      "validTo": "1979-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 15200,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 15200,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 1267,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.034014
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1980-01-01",
+      "dimensions": {
+        "year": "1980"
+      },
+      "validFrom": "1980-01-01",
+      "validTo": "1980-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 16100,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 1342,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.059211
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1980-05-01",
+      "dimensions": {
+        "year": "1980"
+      },
+      "validFrom": "1980-05-01",
+      "validTo": "1980-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 16900,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 16633,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 1408,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.049689
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1981-01-01",
+      "dimensions": {
+        "year": "1981"
+      },
+      "validFrom": "1981-01-01",
+      "validTo": "1981-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 17400,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 1450,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.029586
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1981-05-01",
+      "dimensions": {
+        "year": "1981"
+      },
+      "validFrom": "1981-05-01",
+      "validTo": "1981-09-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 19100,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 1592,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.097701
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1981-10-01",
+      "dimensions": {
+        "year": "1981"
+      },
+      "validFrom": "1981-10-01",
+      "validTo": "1982-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 19600,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 18658,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 1633,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.026178
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1982-05-01",
+      "dimensions": {
+        "year": "1982"
+      },
+      "validFrom": "1982-05-01",
+      "validTo": "1982-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 21200,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 20667,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 1767,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.081633
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1983-01-01",
+      "dimensions": {
+        "year": "1983"
+      },
+      "validFrom": "1983-01-01",
+      "validTo": "1983-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 21800,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 1817,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.028302
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1983-05-01",
+      "dimensions": {
+        "year": "1983"
+      },
+      "validFrom": "1983-05-01",
+      "validTo": "1984-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 22600,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 22333,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 1883,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.036697
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1984-05-01",
+      "dimensions": {
+        "year": "1984"
+      },
+      "validFrom": "1984-05-01",
+      "validTo": "1985-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 24200,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 23667,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 2017,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.070796
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1985-05-01",
+      "dimensions": {
+        "year": "1985"
+      },
+      "validFrom": "1985-05-01",
+      "validTo": "1985-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 25900,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 25333,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 2158,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.070248
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1986-01-01",
+      "dimensions": {
+        "year": "1986"
+      },
+      "validFrom": "1986-01-01",
+      "validTo": "1986-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 26300,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 2192,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.015444
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1986-05-01",
+      "dimensions": {
+        "year": "1986"
+      },
+      "validFrom": "1986-05-01",
+      "validTo": "1987-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 28000,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 27433,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 2333,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.064639
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1987-05-01",
+      "dimensions": {
+        "year": "1987"
+      },
+      "validFrom": "1987-05-01",
+      "validTo": "1987-12-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 29900,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 29267,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 2492,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.067857
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1988-01-01",
+      "dimensions": {
+        "year": "1988"
+      },
+      "validFrom": "1988-01-01",
+      "validTo": "1988-03-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 30400,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 2533,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.016722
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1988-04-01",
+      "dimensions": {
+        "year": "1988"
+      },
+      "validFrom": "1988-04-01",
+      "validTo": "1989-03-31",
+      "data": {
+        "grunnbelop": {
+          "amount": 31000,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 30850,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 2583,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.019737
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1989-04-01",
+      "dimensions": {
+        "year": "1989"
+      },
+      "validFrom": "1989-04-01",
+      "validTo": "1990-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 32700,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 32275,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 2725,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.054839
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1990-05-01",
+      "dimensions": {
+        "year": "1990"
+      },
+      "validFrom": "1990-05-01",
+      "validTo": "1990-11-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 34000,
+          "currency": "NOK"
+        },
+        "annualAverage": null,
+        "monthly": {
+          "amount": 2833,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.039755
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1990-12-01",
+      "dimensions": {
+        "year": "1990"
+      },
+      "validFrom": "1990-12-01",
+      "validTo": "1991-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 34100,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 33575,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 2842,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.002941
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1991-05-01",
+      "dimensions": {
+        "year": "1991"
+      },
+      "validFrom": "1991-05-01",
+      "validTo": "1992-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 35500,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 35033,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 2958,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.041056
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1992-05-01",
+      "dimensions": {
+        "year": "1992"
+      },
+      "validFrom": "1992-05-01",
+      "validTo": "1993-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 36500,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 36167,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 3042,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.028169
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1993-05-01",
+      "dimensions": {
+        "year": "1993"
+      },
+      "validFrom": "1993-05-01",
+      "validTo": "1994-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 37300,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 37033,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 3108,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.021918
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1994-05-01",
+      "dimensions": {
+        "year": "1994"
+      },
+      "validFrom": "1994-05-01",
+      "validTo": "1995-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 38080,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 37820,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 3173,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.020912
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1995-05-01",
+      "dimensions": {
+        "year": "1995"
+      },
+      "validFrom": "1995-05-01",
+      "validTo": "1996-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 39230,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 38847,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 3269,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.0302
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1996-05-01",
+      "dimensions": {
+        "year": "1996"
+      },
+      "validFrom": "1996-05-01",
+      "validTo": "1997-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 41000,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 40410,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 3417,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.045119
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1997-05-01",
+      "dimensions": {
+        "year": "1997"
+      },
+      "validFrom": "1997-05-01",
+      "validTo": "1998-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 42500,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 42000,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 3542,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.036585
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1998-05-01",
+      "dimensions": {
+        "year": "1998"
+      },
+      "validFrom": "1998-05-01",
+      "validTo": "1999-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 45370,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 44413,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 3781,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.067529
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-1999-05-01",
+      "dimensions": {
+        "year": "1999"
+      },
+      "validFrom": "1999-05-01",
+      "validTo": "2000-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 46950,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 46423,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 3913,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.034825
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2000-05-01",
+      "dimensions": {
+        "year": "2000"
+      },
+      "validFrom": "2000-05-01",
+      "validTo": "2001-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 49090,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 48377,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 4091,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.04558
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2001-05-01",
+      "dimensions": {
+        "year": "2001"
+      },
+      "validFrom": "2001-05-01",
+      "validTo": "2002-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 51360,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 50603,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 4280,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.046242
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2002-05-01",
+      "dimensions": {
+        "year": "2002"
+      },
+      "validFrom": "2002-05-01",
+      "validTo": "2003-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 54170,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 53233,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 4514,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.054712
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2003-05-01",
+      "dimensions": {
+        "year": "2003"
+      },
+      "validFrom": "2003-05-01",
+      "validTo": "2004-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 56861,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 55964,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 4738,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.049677
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2004-05-01",
+      "dimensions": {
+        "year": "2004"
+      },
+      "validFrom": "2004-05-01",
+      "validTo": "2005-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 58778,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 58139,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 4898,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.033714
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2005-05-01",
+      "dimensions": {
+        "year": "2005"
+      },
+      "validFrom": "2005-05-01",
+      "validTo": "2006-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 60699,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 60059,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 5058,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.032682
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2006-05-01",
+      "dimensions": {
+        "year": "2006"
+      },
+      "validFrom": "2006-05-01",
+      "validTo": "2007-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 62892,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 62161,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 5241,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.036129
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2007-05-01",
+      "dimensions": {
+        "year": "2007"
+      },
+      "validFrom": "2007-05-01",
+      "validTo": "2008-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 66812,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 65505,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 5568,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.062329
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2008-05-01",
+      "dimensions": {
+        "year": "2008"
+      },
+      "validFrom": "2008-05-01",
+      "validTo": "2009-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 70256,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 69108,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 5855,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.051548
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2009-05-01",
+      "dimensions": {
+        "year": "2009"
+      },
+      "validFrom": "2009-05-01",
+      "validTo": "2010-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 72881,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 72006,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 6073,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.037363
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2010-05-01",
+      "dimensions": {
+        "year": "2010"
+      },
+      "validFrom": "2010-05-01",
+      "validTo": "2011-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 75641,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 74721,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 6303,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.03787
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2011-05-01",
+      "dimensions": {
+        "year": "2011"
+      },
+      "validFrom": "2011-05-01",
+      "validTo": "2012-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 79216,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 78024,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 6601,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.047263
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2012-05-01",
+      "dimensions": {
+        "year": "2012"
+      },
+      "validFrom": "2012-05-01",
+      "validTo": "2013-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 82122,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 81153,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 6844,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.036685
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2013-05-01",
+      "dimensions": {
+        "year": "2013"
+      },
+      "validFrom": "2013-05-01",
+      "validTo": "2014-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 85245,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 84204,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 7104,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.038029
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2014-05-01",
+      "dimensions": {
+        "year": "2014"
+      },
+      "validFrom": "2014-05-01",
+      "validTo": "2015-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 88370,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 87328,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 7364,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.036659
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2015-05-01",
+      "dimensions": {
+        "year": "2015"
+      },
+      "validFrom": "2015-05-01",
+      "validTo": "2016-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 90068,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 89502,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 7506,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.019214
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2016-05-01",
+      "dimensions": {
+        "year": "2016"
+      },
+      "validFrom": "2016-05-01",
+      "validTo": "2017-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 92576,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 91740,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 7715,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.027846
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2017-05-01",
+      "dimensions": {
+        "year": "2017"
+      },
+      "validFrom": "2017-05-01",
+      "validTo": "2018-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 93634,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 93281,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 7803,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.011428
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2018-05-01",
+      "dimensions": {
+        "year": "2018"
+      },
+      "validFrom": "2018-05-01",
+      "validTo": "2019-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 96883,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 95800,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 8074,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.034699
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2019-05-01",
+      "dimensions": {
+        "year": "2019"
+      },
+      "validFrom": "2019-05-01",
+      "validTo": "2020-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 99858,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 98866,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 8322,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.030707
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2020-05-01",
+      "dimensions": {
+        "year": "2020"
+      },
+      "validFrom": "2020-05-01",
+      "validTo": "2021-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 101351,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 100853,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 8446,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.014951
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2021-05-01",
+      "dimensions": {
+        "year": "2021"
+      },
+      "validFrom": "2021-05-01",
+      "validTo": "2022-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 106399,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 104716,
+          "currency": "NOK"
+        },
+        "monthly": {
+          "amount": 8867,
+          "currency": "NOK"
+        },
+        "adjustmentFactor": 1.049807
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2022-05-01",
+      "dimensions": {
+        "year": "2022"
+      },
+      "validFrom": "2022-05-01",
+      "validTo": "2023-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 111477,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 109784,
+          "currency": "NOK"
+        },
+        "monthly": null,
+        "adjustmentFactor": 1.047726
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2023-05-01",
+      "dimensions": {
+        "year": "2023"
+      },
+      "validFrom": "2023-05-01",
+      "validTo": "2024-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 118620,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 116239,
+          "currency": "NOK"
+        },
+        "monthly": null,
+        "adjustmentFactor": 1.064076
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2024-05-01",
+      "dimensions": {
+        "year": "2024"
+      },
+      "validFrom": "2024-05-01",
+      "validTo": "2025-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 124028,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 122225,
+          "currency": "NOK"
+        },
+        "monthly": null,
+        "adjustmentFactor": 1.045591
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2025-05-01",
+      "dimensions": {
+        "year": "2025"
+      },
+      "validFrom": "2025-05-01",
+      "validTo": "2026-04-30",
+      "data": {
+        "grunnbelop": {
+          "amount": 130160,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 128116,
+          "currency": "NOK"
+        },
+        "monthly": null,
+        "adjustmentFactor": 1.04944
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    },
+    {
+      "id": "no-g-2026-05-01",
+      "dimensions": {
+        "year": "2026"
+      },
+      "validFrom": "2026-05-01",
+      "validTo": null,
+      "data": {
+        "grunnbelop": {
+          "amount": 136549,
+          "currency": "NOK"
+        },
+        "annualAverage": {
+          "amount": 134419,
+          "currency": "NOK"
+        },
+        "monthly": null,
+        "adjustmentFactor": 1.049085
+      },
+      "source": {
+        "publisher": "NAV",
+        "url": "https://www.nav.no/grunnbelopet",
+        "lastUpdated": "2026-05-20",
+        "verifiedOn": "2026-11-20",
+        "licenseStatus": "not-assessed"
+      }
+    }
+  ]
+}

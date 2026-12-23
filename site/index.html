@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Norwegian facts with sources and effective dates | The Facts</title>
+    <meta
+      name="description"
+      content="Explore source-backed Norwegian reference facts, their effective dates, coverage, and original sources."
+    />
+    <link rel="canonical" href="__SITE_URL__" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The Facts: Norwegian facts with sources and effective dates" />
+    <meta
+      property="og:description"
+      content="Explore source-backed Norwegian reference facts, their effective dates, coverage, and original sources."
+    />
+    <meta property="og:url" content="__SITE_URL__" />
+    <meta name="theme-color" content="#153a35" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="__BASE_PATH__" aria-label="The Facts home">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>The Facts</span>
+      </a>
+      <nav aria-label="Views">
+        <a aria-current="page" href="__BASE_PATH__">Explore</a>
+        <a href="__BASE_PATH__agent/">Agent view</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <p class="eyebrow">Source-backed reference data</p>
+        <h1>Facts you can trace to their source.</h1>
+        <p class="hero-copy">
+          Explore Norwegian public schedules and reference data by category, effective date, and
+          supported filters. Every record includes its source and verification date.
+        </p>
+        <p class="availability" id="connection-status" role="status">Connecting to the facts server…</p>
+      </section>
+
+      <section class="explore-grid" aria-label="Fact categories and query">
+        <div class="category-panel panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Browse</p>
+              <h2>Available categories</h2>
+            </div>
+          </div>
+          <div id="category-list" class="category-list">__CATEGORY_CARDS__</div>
+        </div>
+
+        <section class="query-panel panel" aria-labelledby="query-heading">
+          <p class="eyebrow">Ask the facts</p>
+          <h2 id="query-heading">Find records</h2>
+          <form id="fact-query">
+            <label for="category-select">Category</label>
+            <select id="category-select" name="category" required>
+              <option value="">Choose a category</option>
+              __CATEGORY_OPTIONS__
+            </select>
+            <div id="filters" class="filters"></div>
+            <label for="result-limit">Maximum records</label>
+            <select id="result-limit" name="limit">
+              <option value="50">50</option>
+              <option value="100" selected>100</option>
+              <option value="500">500</option>
+            </select>
+            <button type="submit">Get facts</button>
+          </form>
+          <p id="query-status" class="query-status" role="status" aria-live="polite"></p>
+          <div id="query-results" class="query-results"></div>
+        </section>
+      </section>
+
+      <section class="about panel">
+        <div>
+          <p class="eyebrow">Designed for reuse</p>
+          <h2>Readable by people. Queryable by agents.</h2>
+        </div>
+        <p>
+          Each category has a static, linkable reference page, while the interactive view queries
+          the same facts through the Model Context Protocol server. See the
+          <a href="__BASE_PATH__llms.txt">agent index</a> or
+          <a href="__BASE_PATH__agent/">plain-language agent view</a>.
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>Facts include publisher, source URL, effective period, and verification date.</span>
+      <span><a href="__BASE_PATH__privacy/">Privacy</a> · <a href="https://github.com/__REPOSITORY__">Source code</a></span>
+    </footer>
+    <script id="facts-catalog" type="application/json">__CATALOG_JSON__</script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

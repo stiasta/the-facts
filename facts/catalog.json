@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "no.social-security.grunnbelop",
+      "country": "NO",
+      "name": "Folketrygdens grunnbeløp (G)",
+      "description": "Historical values of the Norwegian National Insurance basic amount, including the annual average.",
+      "dataPath": "no/social-security/grunnbelop.json",
+      "fields": [
+        {
+          "name": "grunnbelop",
+          "type": "money",
+          "unit": null,
+          "description": "Basic amount applicable from validFrom, represented as { amount, currency }."
+        },
+        {
+          "name": "annualAverage",
+          "type": "money",
+          "unit": null,
+          "description": "Annual average basic amount as published by NAV, represented as { amount, currency }.",
+          "nullable": true
+        },
+        {
+          "name": "monthly",
+          "type": "money",
+          "unit": null,
+          "description": "Monthly amount as published by NAV, represented as { amount, currency }.",
+          "nullable": true
+        },
+        {
+          "name": "adjustmentFactor",
+          "type": "number",
+          "unit": null,
+          "description": "Adjustment factor as published by NAV.",
+          "nullable": true
+        }
+      ],
+      "filters": [
+        {
+          "name": "year",
+          "type": "string",
+          "description": "Year in which the basic amount became effective."
+        }
+      ]
+    },
+    {
+      "id": "no.travel.foreign-diet-rates",
+      "country": "NO",
+      "name": "Statens kostsatser for utenlandsreiser",
+      "description": "Historical Norwegian State foreign-travel meal allowances by country and, where specified, city. Coverage is partial; only sourced effective periods are included.",
+      "dataPath": "no/travel/foreign-diet-rates.json",
+      "fields": [
+        {
+          "name": "costAllowance",
+          "type": "money",
+          "unit": null,
+          "description": "Daily meal allowance (kostgodtgjørelse), represented as { amount, currency }."
+        },
+        {
+          "name": "administrativelySetFrom",
+          "type": "string",
+          "unit": null,
+          "description": "Country or city whose rate was used when the source explicitly states that this rate is administratively set.",
+          "nullable": true
+        }
+      ],
+      "filters": [
+        {
+          "name": "year",
+          "type": "string",
+          "description": "Calendar year in which the rate applies."
+        },
+        {
+          "name": "worldRegion",
+          "type": "string",
+          "description": "Source's world-region label."
+        },
+        {
+          "name": "country",
+          "type": "string",
+          "description": "Country or territory name as given by the source."
+        },
+        {
+          "name": "city",
+          "type": "string",
+          "description": "City-specific rate name as given by the source."
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "description": "Combined country and optional city label."
+        }
+      ]
+    },
+    {
+      "id": "no.tax.trinnskatt",
+      "country": "NO",
+      "name": "Trinnskatt",
+      "description": "Historical Norwegian bracket-tax thresholds and rates for tax years 2016 onward, including published special rates for residents of designated northern regions. This is one component of personal income tax, not a complete tax calculation.",
+      "dataPath": "no/tax/trinnskatt.json",
+      "fields": [
+        {
+          "name": "incomeFromNok",
+          "type": "number",
+          "unit": "NOK per year",
+          "description": "Lower income boundary as published for this bracket."
+        },
+        {
+          "name": "incomeToNok",
+          "type": "number",
+          "unit": "NOK per year",
+          "description": "Upper income boundary as published for this bracket.",
+          "nullable": true
+        },
+        {
+          "name": "incomeRangeQualifier",
+          "type": "string",
+          "unit": null,
+          "description": "Source wording for the range: between, over, or from-and-including. Thresholds are preserved as published and are not normalized for calculations."
+        },
+        {
+          "name": "ratePercent",
+          "type": "number",
+          "unit": "%",
+          "description": "Published national trinnskatt rate for the bracket."
+        },
+        {
+          "name": "regionalException",
+          "type": "string",
+          "unit": null,
+          "description": "Region named by the source for an alternate bracket rate.",
+          "nullable": true
+        },
+        {
+          "name": "regionalRatePercent",
+          "type": "number",
+          "unit": "%",
+          "description": "Alternate rate published for the named region; replaces ratePercent for that region.",
+          "nullable": true
+        }
+      ],
+      "filters": [
+        {
+          "name": "year",
+          "type": "string",
+          "description": "Norwegian tax year."
+        },
+        {
+          "name": "tier",
+          "type": "string",
+          "description": "Bracket number."
+        }
+      ]
+    }
+  ]
+}
